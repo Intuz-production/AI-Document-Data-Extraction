@@ -4,7 +4,7 @@
     "instanceId": "{YOUR_INSTANCE_ID}",
     "templateCredsSetupCompleted": true
   },
-  "name": "Development Done - FAX Content Extraction",
+  "name": "Automate data extraction from faxes & PDFs using Google Gemini and Google Sheets",
   "tags": [
     {
       "id": "m1paRrANi4GrQXxX",
