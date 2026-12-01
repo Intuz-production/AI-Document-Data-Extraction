@@ -50,7 +50,7 @@ Here is a detailed, step-by-step guide to help you configure and run this workfl
 
 Please ensure you have the following ready:
 
-- The `FAX-Content-Extraction.json` file we provided.
+- The `workflow.json` file we provided.
 - Active accounts for n8n, Google Drive, Google Cloud (for Gemini AI), and Google Sheets.
 - A Google Sheet created with header columns that match the data you want to extract (e.g., Patient ID, Patient Name, Date of Birth, etc.).
 
@@ -59,7 +59,7 @@ Please ensure you have the following ready:
 **Step 1: Import the Workflow**
 
 - Open your n8n canvas.
-- Click **Import from File** and select the `FAX-Content-Extraction.json` file.
+- Click **Import from File** and select the `workflow.json` file.
 - The workflow will appear on your canvas.
 
 **Step 2: Set Up the Form Trigger**
